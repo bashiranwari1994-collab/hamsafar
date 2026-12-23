@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>همسفر | Hamsafar</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ background:#111;
+ color:white;
+}
+header{
+ padding:22px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #444;
+}
+.logo{font-size:28px;color:#D4AF37;font-weight:bold}
+button{
+ cursor:pointer;
+ border:0;
+ border-radius:8px;
+ padding:12px 20px;
+ font-size:15px;
+}
+.lang{background:#333;color:white}
+.hero{
+ min-height:75vh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:35px 20px;
+ background:linear-gradient(145deg,#111,#38101b);
+}
+h1{font-size:38px;color:#D4AF37}
+.hero p{font-size:19px;line-height:2;max-width:550px}
+.start{
+ background:#A61932;
+ color:white;
+ margin-top:20px;
+ font-weight:bold;
+}
+.start:hover{background:#c52b49}
+.features{
+ padding:35px 8%;
+ text-align:center;
+}
+.features h2{color:#D4AF37}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:15px;
+ margin-top:25px;
+}
+.card{
+ background:#222;
+ border:1px solid #A61932;
+ border-radius:12px;
+ padding:25px 15px;
+ line-height:2;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#bbb;
+ border-top:1px solid #444;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">همسفر</div>
+ <button class="lang" onclick="changeLang()">English</button>
+</header>
+
+<section class="hero">
+ <h1 id="title">همراهی برای یک زندگی مشترک</h1>
+ <p id="desc">
+ در همسفر، آشنایی محترمانه و هدفمند برای ازدواج،
+ با تأکید بر اعتماد، صداقت و حفظ حریم خصوصی.
+ </p>
+ <button class="start" id="start">به‌زودی ثبت‌نام کنید</button>
+</section>
+
+<section class="features">
+ <h2 id="featuresTitle">امکانات همسفر</h2>
+ <div class="cards">
+  <div class="card" id="c1">❤️<br>جست‌وجوی همسر مناسب</div>
+  <div class="card" id="c2">🛡️<br>تأیید هویت و امنیت</div>
+  <div class="card" id="c3">👨‍👩‍👧<br>هماهنگی خانواده‌ها</div>
+ </div>
+</section>
+
+<footer>
+ © 2026 Hamsafar | همسفر
+</footer>
+
+<script>
+let english=false;
+function changeLang(){
+ english=!english;
+ document.documentElement.lang=english?"en":"fa";
+ document.documentElement.dir=english?"ltr":"rtl";
+ document.querySelector(".logo").textContent=english?"Hamsafar":"همسفر";
+ document.querySelector(".lang").textContent=english?"فارسی":"English";
+ document.getElementById("title").textContent=english?"Companionship for a Shared Life":"همراهی برای یک زندگی مشترک";
+ document.getElementById("desc").textContent=english?"A respectful and purposeful way to meet for marriage, built on trust and privacy.":"در همسفر، آشنایی محترمانه و هدفمند برای ازدواج، با تأکید بر اعتماد، صداقت و حفظ حریم خصوصی.";
+ document.getElementById("start").textContent=english?"Registration Coming Soon":"به‌زودی ثبت‌نام کنید";
+ document.getElementById("featuresTitle").textContent=english?"Hamsafar Features":"امکانات همسفر";
+ document.getElementById("c1").innerHTML="❤️<br>"+(english?"Find a suitable partner":"جست‌وجوی همسر مناسب");
+ document.getElementById("c2").innerHTML="🛡️<br>"+(english?"Identity verification and security":"تأیید هویت و امنیت");
+ document.getElementById("c3").innerHTML="👨‍👩‍👧<br>"+(english?"Family coordination":"هماهنگی خانواده‌ها");
+}
+</script>
+</body>
+</html>
